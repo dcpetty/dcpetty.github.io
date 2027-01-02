@@ -27,10 +27,18 @@ EARLY_PHASE = [
     (13.0, 400_000_000),    # after day 107 → day 120: 06/15-06/28, reduced operations estimate post-MOU
     (20.0, 750_000_000),    # after day 120 → day 140: 06/28-07/18, renewed hostilities
     (47.0, 500_000_000),    # after day 140 → day 187: 07/18-09/03, lower-intensity conflict / quiescent period
+    (13.0, 750_000_000),    # after day 187 → day 200: 09/03-09/16, renewed attacks
+    (9.0, 500_000_000),     # after day 200 → day 209: 09/16-09/25, diplomatic opening
+    (16.0, 750_000_000),    # after day 209 → day 225: 09/25-10/11, renewed shipping attacks
+    (7.0, 1_000_000_000),   # after day 225 → day 232: 10/11-10/18, increased attacks
+    (14.0, 500_000_000),    # after day 232 → day 246: 10/18-11/01, reduced attack tempo
+    (21.0, 750_000_000),    # after day 246 → day 267: 11/01-11/22, renewed escalation
+    (9.0, 1_000_000_000),   # after day 267 → day 276: 11/22-12/01, near-daily US strikes
+    (31.0, 1_250_000_000),  # after day 276 → day 307: 12/01-01/01, intensified shipping attacks
 ]
 
 # Steady-state average estimated dollars per day rate after latest TACO
-STEADY_RATE = 750_000_000     # after day 187: 09/03-present, renewed hostilities
+STEADY_RATE = 1_500_000_000 # after day 307: 01/01-present, renewed major combat    
 
 # =========================
 # DERIVED
